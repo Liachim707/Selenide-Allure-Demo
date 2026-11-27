@@ -15,42 +15,6 @@
 - `@Description` — описание проверки;
 - `@Step` — отдельные шаги теста.
 
-## Технологии
-
-- Java 17
-- Maven
-- Selenide 7.9.3
-- JUnit 5.12.2
-- Allure JUnit 5 2.29.1
-- Allure Maven Plugin 2.12.0
-
-## Структура проекта
-
-```text
-.
-├── pom.xml
-└── src
-    └── test
-        └── java
-            └── tests
-                └── GoogleSearchTest.java
-```
-
-## Требования
-
-Перед запуском установите:
-
-1. JDK 17 или новее.
-2. Apache Maven 3.8.6 или новее.
-3. Браузер Google Chrome или Chromium.
-
-Проверьте доступность Java и Maven в командной строке:
-
-```bash
-java -version
-mvn -version
-```
-
 ## Как запустить проект
 
 1. Склонируйте репозиторий:
